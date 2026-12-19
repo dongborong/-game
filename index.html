@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>津门寻宝 · 哏都漫游记｜天津文旅 3D 漫游游戏</title>
+<meta name="description" content="一款以天津文旅为主题的 3D 网页漫游寻宝游戏：14 步主线、20 余处真实地标与非遗、可骑的自行车、真 3D 滑雪、茶馆相声与拍照相册。">
+<style>
+  :root{--gold:#e8c98f;--ink:#f6efe0;--bg:#0d1118;--panel:rgba(22,28,38,.72);--line:rgba(232,201,143,.25)}
+  *{box-sizing:border-box}html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.7}
+  a{color:inherit;text-decoration:none}header{position:sticky;top:0;z-index:9;background:rgba(10,14,20,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{font-weight:800;letter-spacing:.08em;color:var(--gold);white-space:nowrap}.brand small{display:block;font-weight:400;font-size:10px;opacity:.65;letter-spacing:.2em}
+  .nav-links{display:flex;gap:18px;font-size:14px;opacity:.85}.nav-links a:hover{color:var(--gold)}
+  .btn{display:inline-block;padding:10px 22px;border-radius:24px;background:linear-gradient(135deg,#c9873a,#e8c98f);color:#191208;font-weight:700;font-size:14px;border:0;cursor:pointer}
+  .btn:hover{filter:brightness(1.08)}
+  .hero{padding:72px 0 46px;background:radial-gradient(ellipse at 70% 0%,rgba(200,140,60,.18),transparent 60%)}
+  .hero h1{font-size:clamp(32px,6vw,58px);margin:0 0 12px;letter-spacing:.04em;color:#fff}
+  .hero .sub{font-size:17px;opacity:.82;max-width:720px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.tags span{font-size:12px;padding:5px 12px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.04)}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--line)}
+  section{padding:48px 0;border-top:1px solid rgba(255,255,255,.05)}
+  h2{font-size:26px;margin:0 0 6px;color:var(--gold)}.lead{opacity:.7;font-size:14px;margin:0 0 24px}
+  .gamebox{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#05070a;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+  .gamebox iframe{display:block;width:100%;height:min(72vh,720px);border:0;background:#05070a}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;font-size:12px;background:rgba(255,255,255,.05);flex-wrap:wrap}
+  .cardgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .card img{width:100%;height:120px;object-fit:cover;display:block}.card .ct{padding:10px 12px}.card b{font-size:14px}.card p{font-size:12px;opacity:.7;margin:4px 0 0}
+  .tag{display:inline-block;font-size:10px;border:1px solid var(--line);border-radius:10px;padding:2px 8px;color:var(--gold);margin-top:6px}
+  .rank{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:14px}
+  .rank table{width:100%;border-collapse:collapse}.rank td,.rank th{padding:7px 6px;border-bottom:1px solid rgba(255,255,255,.07);text-align:left;font-size:13px}
+  .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .about div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .about h3{margin:0 0 8px;color:var(--gold);font-size:16px}.about p{font-size:13px;opacity:.78;margin:0}
+  footer{padding:34px 0;text-align:center;font-size:12px;opacity:.6;border-top:1px solid var(--line)}
+  @media(max-width:700px){.nav-links{display:none}.hero{padding:46px 0 30px}.gamebox iframe{height:66vh}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top">津门寻宝 · 哏都漫游记<small>JINMEN TREASURE HUNT</small></a>
+  <div class="nav-links"><a href="#play">开始游戏</a><a href="#album">文旅图册</a><a href="#rank">排行榜</a><a href="#about">关于作品</a></div>
+  <a class="btn" href="#play">立即游玩</a>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <h1>在海河畔，逛一座会玩的城市</h1>
+  <p class="sub">《津门寻宝·哏都漫游记》是一款天津文旅 3D 网页漫游寻宝游戏。从西北角早点摊的煎饼馃子，到天津之眼的夜色；从泥人张、风筝魏到蓟州雪场——14 步主线，把天津的烟火气与非遗做成能走、能骑、能吃、能听、能拍的互动体验。</p>
+  <div class="tags"><span>🎯 14 步主线</span><span>🏛️ 20+ 真实文旅 IP</span><span>🚲 可骑自行车</span><span>🎿 真 3D 滑雪</span><span>🎭 茶馆相声</span><span>📷 拍照相册</span></div>
+  <div class="hero-cta"><a class="btn" href="#play">▶ 开始游玩</a><a class="btn ghost" href="#album">看看图册</a></div>
+</div>
+
+<div class="wrap" id="play">
+  <section style="border:0;padding-top:10px">
+    <h2>开始游戏</h2>
+    <p class="lead">游戏在本页内直接运行，无需下载安装。首次加载约需几秒；建议使用 Chrome / Edge 桌面浏览器，手机请横屏。</p>
+    <div class="gamebox">
+      <div class="bar"><span>🎮 津门寻宝 · 哏都漫游记</span><span>WASD 移动 · E 互动 · G 带我去 · V 切视角 · J 手账</span><button class="btn ghost" id="full" style="padding:5px 14px">⛶ 全屏</button></div>
+      <iframe id="game" src="game.html" title="津门寻宝游戏" allow="fullscreen; autoplay; microphone"></iframe>
+    </div>
+  </section>
+</div>
+
+<div class="wrap" id="album"><section>
+  <h2>文旅图册</h2>
+  <p class="lead">25 张原创插画，对应天津真实存在的地标、非遗与美食。数据由后端接口 <code>/api/gallery</code> 提供。</p>
+  <div class="cardgrid" id="gallery"><div class="rank">图册加载中…</div></div>
+</section></div>
+
+<div class="wrap" id="rank"><section>
+  <h2>玩家榜单</h2>
+  <p class="lead">通关成绩保存在后端 <code>/api/score</code>，这里展示前 10 名。</p>
+  <div class="rank" id="rankBox">榜单加载中…</div>
+</section></div>
+
+<div class="wrap" id="about"><section>
+  <h2>关于作品</h2>
+  <p class="lead">天津文旅 × 数字游戏 × 非遗科普</p>
+  <div class="about">
+    <div><h3>内容来源</h3><p>海河、天津之眼、五大道、古文化街、泥人张、杨柳青年画、风筝魏、狗不理、蓟州滑雪场、东疆海鸥季等，均为天津真实存在或具有明确地域标识的文化元素。</p></div>
+    <div><h3>玩法设计</h3><p>摊煎饼画圈、搓麻花、快板节奏、冬泳、跳水、赶海、喂海鸥、盘山、放风筝、滑冰、五子棋、滑雪、划船、博物馆问答、捧哏接茬儿等玩法各异的小游戏；每个都有明确过关要求。</p></div>
+    <div><h3>技术实现</h3><p>前端：Three.js + 原生 JavaScript，单文件 HTML 可离线运行；后端：Node.js 原生 http，提供存档、成绩、图册与榜单接口。AI 辅助创作已如实申报。</p></div>
+    <div><h3>参赛作者</h3><p>董卜荣 · 山东外事职业大学 · 学号 22642270086<br>作品名称：津门寻宝·哏都漫游记</p></div>
+  </div>
+</section></div>
+</main>
+
+<footer><div class="wrap">© 2026 津门寻宝 · 哏都漫游记　|　千里杯·文旅创新创意大赛 · 游戏 / 数字产品赛道</div></footer>
+
+<script>
+const g=document.getElementById('game');
+document.getElementById('full').onclick=()=>{ try{ g.requestFullscreen&&g.requestFullscreen(); }catch(e){} };
+fetch('/api/gallery').then(r=>r.json()).then(d=>{
+  const box=document.getElementById('gallery');
+  const list=(d.images||[]).slice(0,12);
+  box.innerHTML=list.map(x=>`<div class="card"><img src="${x.file}" alt="${x.title}"><div class="ct"><b>${x.title}</b><p>${x.desc||''}</p><span class="tag">${x.tag||'津门文旅'}</span></div></div>`).join('')||'<div class="rank">暂无图册数据</div>';
+}).catch(()=>{document.getElementById('gallery').innerHTML='<div class="rank">图册接口暂不可用</div>'});
+fetch('/api/leaderboard?limit=10').then(r=>r.json()).then(d=>{
+  const list=d.list||[];
+  document.getElementById('rankBox').innerHTML=list.length?`<table><tr><th>#</th><th>玩家</th><th>难度</th><th>用时</th><th>声望</th></tr>${list.map((x,i)=>`<tr><td>${i+1}</td><td>${x.name||'匿名用户'}</td><td>${x.difficulty||'-'}</td><td>${x.timeSec?Math.round(x.timeSec)+'s':'-'}</td><td>${x.rep||0}</td></tr>`).join('')}</table>`:'<div>还没有成绩，快去游戏里拿第一吧！</div>';
+}).catch(()=>{document.getElementById('rankBox').innerHTML='榜单接口暂不可用';});
+</script>
+</body>
+</html>
